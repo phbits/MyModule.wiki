@@ -1,3 +1,4 @@
-# MyModule - 0.0.0.1 #
+# MyModule v#.#.# #
 
-Welcome to `MyModule` v0.0.0.1 wiki pages!
+Welcome to the MyModule test page!
+
