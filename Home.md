@@ -1,6 +1,6 @@
 # Welcome to MyModule wiki
 
-<sup>*MyModule v0.0.4*</sup>
+<sup>*MyModule v0.0.5*</sup>
 
 For documentation please see the [README.md](https://github.com/phbits/MyMOdule/blob/main/README.md)
 
