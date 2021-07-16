@@ -1,5 +1,7 @@
-# MyModule v#.#.# #
+# Welcome to MyModule wiki
 
-Welcome to the MyModule test page!
+<sup>*MyModule v0.0.2*</sup>
 
-debug
+For documentation please see the [README.md](https://github.com/phbits/MyMOdule/blob/main/README.md)
+
+Check back frequently for updates!
