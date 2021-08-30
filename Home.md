@@ -1,7 +1,7 @@
-# Welcome to MyModule wiki
+# MyModule - 0.2.0-preview0001 #
 
-<sup>*MyModule v0.0.11*</sup>
+Welcome to `MyModule` v0.2.0-preview0001 wiki pages!
 
-For documentation please see the [README.md](https://github.com/phbits/MyMOdule/blob/main/README.md)
+Changelog fixed.
 
-Check back frequently for updates!
+trigger build pipeline with change.
